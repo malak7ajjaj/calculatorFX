@@ -1,0 +1,51 @@
+/* تنسيق جسم الآلة الحاسبة (الخلفية الكبيرة) */
+.root {
+    -fx-background-color: #f8f1f1; /* لون أبيض مائل للوردي الفاتح جداً ليعطي راحة للعين */
+    -fx-padding: 20;
+}
+
+/* تنسيق الشاشة */
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dcdde1;
+    -fx-border-radius: 10;
+    -fx-text-fill: #8e44ad; /* لون الخط موف غامق */
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+}
+
+/* تنسيق عام لكل الأزرار (أزرار الأرقام ستأخذ اللون الزهري) */
+.button {
+    -fx-background-color: #ffb8c6; /* لون زهري لطيف */
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 15; /* زوايا منحنية أكثر لتعطي شكلاً ناعماً */
+    -fx-cursor: hand;
+}
+
+/* تأثير عند مرور الماوس على الأزرار */
+.button:hover {
+    -fx-background-color: #ff8fa3; /* زهري أغمق قليلاً عند التمرير */
+}
+
+/* زر اليساوي (الأزرق السماوي) */
+#equals-button {
+    -fx-background-color: #81ecec; /* أزرق سماوي (Cyan) */
+    -fx-text-fill: #2d3436;
+}
+
+#equals-button:hover {
+    -fx-background-color: #00cec9;
+}
+
+/* زر المسح C وأزرار العمليات (الموف) */
+.operator-button {
+    -fx-background-color: #a29bfe; /* لون موف هادئ */
+    -fx-text-fill: white;
+}
+
+.operator-button:hover {
+    -fx-background-color: #6c5ce7;
+}
